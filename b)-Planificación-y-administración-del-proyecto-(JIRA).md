@@ -1,0 +1,1 @@
+https://brayanrv.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=VMM&view=planning&selectedIssue=VMM-2&issueLimit=100&atlOrigin=eyJpIjoiMzFkOGQ1YjdhNGFiNDlhNzgwZmZiNjk4Nzg4YTNmYTUiLCJwIjoiaiJ9
